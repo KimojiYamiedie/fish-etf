@@ -419,7 +419,7 @@ class Config:
     # 企业微信消息固定末尾（用于标识消息来源）
     # -------------------------
     # 直接作为类属性，确保其他模块能直接访问
-    WECOM_WEBHOOK: str = os.getenv("WECOM_WEBHOOK", "")
+    WECOM_WEBHOOK: str = os.getenv("WECOM_WEBHOOK", "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=7d7da6be-a190-4169-994e-8938f091e98b")
 
     WECOM_MESFOOTER: str = (
         "【GIT-fish-etf】\n"
