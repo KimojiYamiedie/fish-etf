@@ -959,7 +959,7 @@ def test_webhook_connection(webhook: Optional[str] = None) -> bool:
     """
     try:
         if webhook is None:
-            webhook = os.getenv("WECOM_WEBHOOK", Config.WECOM_WEBHOOK)
+            webhook = os.getenv("WECOM_WEBHOOK", 'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=7d7da6be-a190-4169-994e-8938f091e98b')
         
         if not webhook:
             logger.error("企业微信Webhook未配置")
