@@ -762,7 +762,7 @@ except Exception as e:
 # 检查环境变量
 # -------------------------
 try:
-    wecom_webhook = os.getenv("WECOM_WEBHOOK")
+    wecom_webhook = os.getenv("WECOM_WEBHOOK", 'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=7d7da6be-a190-4169-994e-8938f091e98b')
     if wecom_webhook:
         logging.info("检测到WECOM_WEBHOOK环境变量已设置")
     else:
