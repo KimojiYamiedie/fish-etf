@@ -718,7 +718,7 @@ def send_wechat_message(message: Union[str, pd.DataFrame, Dict],
         
         # 从环境变量获取Webhook（优先于配置文件）
         if webhook is None:
-            webhook = os.getenv("WECOM_WEBHOOK", Config.WECOM_WEBHOOK)
+            webhook = os.getenv("WECOM_WEBHOOK",'https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=7d7da6be-a190-4169-994e-8938f091e98b')
         if not webhook:
             logger.error("企业微信Webhook未配置，无法发送消息")
             return False
