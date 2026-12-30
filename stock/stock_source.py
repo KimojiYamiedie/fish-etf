@@ -154,7 +154,7 @@ def get_stock_daily_data_from_sources(stock_code: str,
                 "interfaces": [
                     {
                         "name": "东方财富日线",
-                        "func_name": "stock_zh_a_hist_min_em",
+                        "func_name": "stock_zh_a_hist",
                         "params": {
                             "period": "daily",
                             "adjust": ""
