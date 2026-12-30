@@ -261,7 +261,7 @@ def get_stock_daily_data_from_sources(stock_code: str,
                             f"(优先级: {priority_idx+1}/{total_priority})")
                 
                 # 调用接口
-                if interface["source_type"] in ["yfinance", "baostock", "tencent", "sina"]:
+                if interface["source_type"] in ["yfinance", "baostock", "tencent", "sina", "easymoney"]:
                     # Baostock、Tencent、Sina、Yahoo Finance特殊处理
                     df = func(
                         symbol=stock_code,
