@@ -437,10 +437,7 @@ def _fetch_baostock_data(symbol: str, start_date: str, end_date: str, data_days:
         # 尝试登录
         if not _baostock_logged_in:
             logger.info("Baostock未登录，尝试登录...")
-            login_result = bs.login(
-                BAOSTOCK_CONFIG["LOGIN_USER"], 
-                BAOSTOCK_CONFIG["LOGIN_PASSWORD"]
-            )
+            login_result = bs.login()
             if login_result.error_code != '0':
                 logger.error(f"Baostock登录失败: {login_result.error_msg}")
                 _baostock_logged_in = False
